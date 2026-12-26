@@ -1,0 +1,17 @@
+Merge, compress and clean PowerPoint (.pptx) files from inside Impress.
+Everything runs locally on your computer; no file is uploaded.
+
+- Merge PPTX files: pick two or more .pptx files and get one presentation
+  with all slides in order, keeping shapes, images, charts and notes.
+  Copied slides use the first file's theme/layout and slide size.
+- Compress PPTX file: downscales oversized images (max 1600 px) and
+  re-encodes them, and removes the package thumbnail. Layout is untouched.
+  Image recompression uses Pillow when available.
+- Remove hidden slides & speaker notes: produces a share-safe copy with
+  hidden slides and speaker notes stripped out.
+
+The result is saved next to the first input file with a _merged,
+_compressed or _clean suffix; your originals are never modified.
+
+More free presentation tools (also local, in your browser):
+https://aippt.org/merge-ppt and https://aippt.org/compress-ppt
