@@ -33,7 +33,7 @@
 - Homepage: https://aippt.org/merge-ppt
   （若 moderator 要求 homepage 为站点首页，改填 https://aippt.org，
    深链保留在描述正文里。）
-- Source repository: 见 README/报告中的 GitHub 仓 URL（建仓后填）
+- Source repository: https://github.com/dunwar/ppt-merge-compress
 - Tags: impress, presentation, pptx, merge, compress, powerpoint
 - Summary: Merge, compress and clean PowerPoint (.pptx) files from inside
   Impress — locally, with no uploads.
